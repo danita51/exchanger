@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { useLocation, useNavigate, Navigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
-const TELEGRAM_BOT_TOKEN = '8603271123:AAFF4dpif76mwY6xrLKEMvcUC573tnAIUpA';
-const TELEGRAM_CHAT_ID = '-5014982896';
+const TELEGRAM_BOT_TOKEN = '8759330023:AAHxZVJDWjemqB7Q6gWpHWTVqacvBFvkje0';
+const TELEGRAM_CHAT_ID = '-5279700937';
 const OPERATOR_USERNAME = 'cryptoex69'; 
 
 type MessengerType = 'telegram' | 'whatsapp';
